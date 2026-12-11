@@ -50,7 +50,7 @@
 1. Open **Extensions** in VS Code (`Ctrl+Shift+X` or `Cmd+Shift+X`).
 2. Search for **Hushit**.
 3. Click **Install**.
-4. Open the Command Palette (`Ctrl+Shift+P` or `Cmd+Shift+P`), select **Preferences: Color Theme**, and choose **Hushit: darker**.
+4. Open the Command Palette (`Ctrl+Shift+P` or `Cmd+Shift+P`), select **Preferences: Color Theme**, and choose **Hushit: darker** or **Hushit: light**.
 
 ## Support
 
