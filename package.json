@@ -2,9 +2,9 @@
 {
   "name": "hushit",
   "displayName": "Hushit",
-  "description": "Dark theme",
+  "description": "Hushit: For Dark and Light themes users",
   "publisher": "taleex",
-  "version": "0.0.3",
+  "version": "0.0.5",
   "license": "MIT",
   "icon": "assets/Hushit.png",
   "repository": {
@@ -20,7 +20,7 @@
   "contributes": {
     "themes": [
       {
-        "label": "Hushit: darker",
+        "label": "Hushit: dark",
         "uiTheme": "vs-dark",
         "path": "./themes/hushit-darker-theme.json"
       },
